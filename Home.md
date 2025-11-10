@@ -10,3 +10,4 @@ Mathildes design er en kilde af inspiration. Produktejeren (læreren) bekræfted
 * I den centrale kolonne, har vi i først omgang kun et område til adviseringer under uret (kantinens menu).
 * Til højre, skriver vi måske kommende aktiviter i stedet for "Skema".
 * Nogle elementer fra designet bliver nok ubrugte eller brugte til de valgfrie ideer i instrukserne, hvis vi har tid til at implementere dem.
+* WU betyder "web udvikler"; MG betyder "mediegrafiker"; GT betyder "grafisk tekniker". Da DM ikke længere er tilbudt af skolen, bliver der kun 3 cirkler til højre, under skemaet/de kommende aktiviter. 
