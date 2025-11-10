@@ -1,5 +1,11 @@
-Velkommen til InfoBoardGruppe5s wiki!
+# Velkommen til InfoBoardGruppe5s wiki!
 
 Her arbejder vi i hold på at danne en ny infoboard til skolen.
 
+## Afvigelser fra designet
+
 Vi udvikler [Mathildes design. Designet findes på Figma.](https://www.figma.com/design/e4GFhQcK7pQvQhRns4lTK1/mathilde?node-id=0-1&p=f&t=qwX5zoHDMvwucFNy-0)
+
+Mathildes design er en kilde af inspiration. 
+* I den centrale kolonne, har vi i først omgang kun et område til adviseringer under uret (kommende aktiviteter).
+* Til højre, har vi ugens menu i stedet for skemaet.
