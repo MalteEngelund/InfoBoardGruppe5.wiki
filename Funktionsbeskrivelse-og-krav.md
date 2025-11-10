@@ -12,33 +12,33 @@ Eleverne på Mediegrafiker uddannelsen har lavet nogle design som I kan følge e
 eller i figma [HER](https://www.figma.com/team_invite/redeem/XlTbosOmwjsOvIugF0GBoC)
 
 ## Faste elementer på tavlerne:
-Kommende aktiviteter
+* Kommende aktiviteter:
 Afdelingens kommende aktiviteter skal vises med tid, titel, uddannelse, holdnavn og lokale. I skal udtænke en strategi for hvornår der skiftes mellem aktuelle og fortløbende aktiviteter. 
-Ugens menu:
+* Ugens menu:
 Det skal være muligt at se hvad kantinen har på menuen i den pågældende uge. Når en dag overskrides fjernes dagens menu fra listen.
-Bustider:
+* Bustider:
 Det skal være muligt at se tider for de fem næste busafgange. Listen skal vises med busnummer, retning og antal minutter til afgang.
-Ur
+* Ur:
 Tavlen skal vises med et tydeligt ur.
 
 ## Valgfrie ideer:
-Nyhedsfeed
+* Nyhedsfeed:
 I kan lave et nyhedsfeed i bunden af skærmen, hvor man får overskrifterne fra de seneste nyheder fra eksempelvis TV2. 
-Aktuelle skolenyheder
+* Aktuelle skolenyheder:
 I kan overveje at lave en hero eller videoafspilning der viser en aktuel skolenyhed i fuld skærm med et vis tidsinterval.
 
 ## Links til API, feed og dokumentation
-Link til Postman dokumentation:
+* Link til Postman dokumentation:
 https://documenter.getpostman.com/view/6540576/TVCZaAub#f1d9ed5e-73ff-4b6d-9534-4f4291bbcb9
-Link til aktivitets API:
+* Link til aktivitets API:
 https://iws.itcn.dk/techcollege/schedules?departmentcode=smed
-Link til TV2 newsfeed:
+* Link til TV2 newsfeed:
 https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fwww.dr.dk%2Fnyheder%2Fservice%2Ffeeds%2Fallenyheder%23
-Link til vejr API:
+* Link til vejr API:
 https://api.openweathermap.org/data/2.5/weather?q=Aalborg&appid=4d58d6f0a435bf7c5a52e2030f17682d&units=metric
-Link til kantine api:
+* Link til kantine api:
 https://infoskaerm.techcollege.dk/umbraco/api/content/getcanteenmenu/?type=json
-Link til rejseplanens API:
+* Link til rejseplanens API:
 https://www.rejseplanen.dk/api/nearbyDepartureBoard?accessId=5b71ed68-7338-4589-8293-f81f0dc92cf2&originCoordLat=57.048731&originCoordLong=9.968186&format=json
 
 ## Lidt råd med på vejen
