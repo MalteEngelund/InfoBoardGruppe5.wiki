@@ -9,3 +9,4 @@ Vi udvikler [Mathildes design. Designet findes på Figma.](https://www.figma.com
 Mathildes design er en kilde af inspiration. 
 * I den centrale kolonne, har vi i først omgang kun et område til adviseringer under uret (kommende aktiviteter).
 * Til højre, har vi ugens menu i stedet for skemaet.
+* Nogle elementer fra designet bliver nok ubrugte eller brugte til de valgfrie ideer i instrukserne, hvis vi har tid til at implementere dem.
