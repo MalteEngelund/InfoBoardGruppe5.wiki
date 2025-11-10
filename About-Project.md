@@ -1,0 +1,1 @@
+The project is a schoolproject dashboard for a screen in our hallway. 
